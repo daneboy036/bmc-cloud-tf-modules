@@ -51,3 +51,9 @@ variable "availability_zones" {
   type        = list(string)
   default     = ["us-east-1a", "us-east-1b"]
 }
+
+variable "enable_dns_support" {
+  description = "Whether to set enable_dns_support and enable_dns_hostnames to true."
+  type        = bool
+  default     = true
+}
